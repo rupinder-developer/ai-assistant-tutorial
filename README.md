@@ -5,7 +5,7 @@ A simple AI chat application built with Next.js and Google Gemini.
 ## Prerequisites
 
 - Node.js 18+
-- Google AI API Key ([Get one here](https://makersuite.google.com/app/apikey))
+- Google AI API Key ([Get one here](https://aistudio.google.com/api-keys))
 
 ## Getting Started
 
